@@ -1,31 +1,46 @@
 # Lucas Duarte Virtuoso
 
-**`Analista de dados e BI | Ciêntista de dados | Economista`**
-**`Data Analyst & BI | Data Scientist | Economist`**
+**`Economista | Analista de Dados e BI | Cientista de Dados`**<br>
+**`Economist | Data & BI Analyst | Data Scientist`**
 
-Olá! Meu nome é Lucas Duarte Virtuoso, tenho 25 anos, sou natural de Minas Gerais. Sou economista em formação pela UFSJ e recém-aprovado no mestrado em Economia Aplicada na UFU. Sou apaixonado por análise de dados, econometria e ciência de dados, e dedico meu tempo a transformar dados em insights valiosos. Cada projeto que desenvolvo é feito do zero, desde o planejamento e modelagem até a implementação prática, sempre com o objetivo de resolver problemas reais.
+Olá! Meu nome é Lucas Duarte Virtuoso, sou natural de Minas Gerais. Sou economista pela UFSJ e mestrando em Economia na UFU, com bolsa CNPq e defesa marcada para fevereiro de 2027. Trabalho com análise de dados, econometria e ciência de dados para responder perguntas reais de empresas e de política pública.
 
-Minha experiência inclui o uso de ferramentas como Google Spreadsheets, Excel, Python, SQL e R, além de conhecimentos avançados em econometria e machine learning. Utilizo este espaço para compartilhar projetos que desenvolvo usando criatividade, rigor analítico e boas práticas de programação.
+Em dezembro de 2026, publiquei, em coautoria, na revista *DRd – Desenvolvimento Regional em debate* um [artigo sobre certificação e exportações de frutas](https://doi.org/10.24302/drd.v16.5994) no Brasil, no Chile e na Argentina. Hoje atuo como analista de dados autônomo, com limpeza e análise de bases para projetos de inteligência artificial. Antes, fiz parte do NEPE/UFSJ, onde participei de 39 relatórios de conjuntura econômica.
 
-Seja bem-vindo ao meu portfólio, cada repositório aqui busca refletir meu comprometimento em aplicar a ciência de dados à solução de problemas em diversos temas. Aqui, você encontrará análises estatísticas, visualizações de dados impactantes e modelos econométricos que demonstram como os dados podem transformar a visão e o rumo dos negócios.
+No dia a dia uso Python, R e Excel, com dados em painel, séries temporais, inferência causal e machine learning. Estou aprofundando SQL e Power BI.
+
+Seja bem-vindo ao meu portfólio! Aqui você encontra análises estatísticas, visualizações e modelos econométricos, com o código aberto para quem quiser conferir.
 
 ---
 
-Hello! My name is Lucas Duarte Virtuoso, I am 25 years old, and I am from Minas Gerais. I am an economist studying at UFSJ and recently accepted into the Master's degree in Applied Economics at UFU. I am passionate about data analysis, econometrics, and data science, and I dedicate my time to transforming data into valuable insights. Each project I develop is done from scratch, from planning and modeling to practical implementation, always with the goal of solving real problems.
+Hello! My name is Lucas Duarte Virtuoso, and I am from Minas Gerais, Brazil. I hold a degree in Economics from UFSJ and I am a master's student in Economics at UFU, with a CNPq scholarship and my defence scheduled for February 2027. I use data analysis, econometrics and data science to answer real questions in business and public policy.
 
-My experience includes the use of tools such as Google Spreadsheets, Excel, Python, SQL, and R, as well as advanced knowledge in econometrics and machine learning. I use this space to share projects that I develop using creativity, analytical rigor, and good programming practices.
+In December 2026, I co-authored an [article on certification and fruit exports](https://doi.org/10.24302/drd.v16.5994) in Brazil, Chile and Argentina, published in the journal *DRd – Desenvolvimento Regional em debate*. I currently work as a freelance data analyst, cleaning and analysing datasets for artificial intelligence projects. Before that, I was part of NEPE/UFSJ, where I contributed to 39 reports on economic conditions.
 
-Welcome to my portfolio, each repository here seeks to reflect my commitment to applying data science to problem-solving in a variety of topics. Here, you will find statistical analyses, impactful data visualizations, and econometric models that demonstrate how data can transform the vision and direction of business.
+I work mainly with Python, R and Excel, applying panel data, time series, causal inference and machine learning. I am currently building up my SQL and Power BI skills.
+
+Welcome to my portfolio! Here you will find statistical analyses, visualisations and econometric models, with open code for anyone who wants to check it.
 
 <p align="left">
-    </a>
-    <a href="https://www.linkedin.com/in/lucas-duarte-virtuoso-69318a206/" target="_blank">
+    <a href="https://www.linkedin.com/in/lucasduartevirtuoso" target="_blank">
     <img 
         alt="LinkedIn" 
-        title="Conecte-se comigo no LinkedIn" 
+        title="Conecte-se comigo no LinkedIn | Connect with me on LinkedIn" 
         src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"
     />
+    </a>
 </p>
+
+---
+
+### 📌 Projetos | Projects
+
+| Projeto · Project | Tema | Topic |
+|:--|:--|:--|
+| [GLOBALGAP](https://github.com/LucasDVirtuoso/GLOBALGAP) | Certificação e exportações de frutas: painel com 693 observações (artigo publicado) | Certification and fruit exports: panel with 693 observations (published article) |
+| [Previsão da cesta básica · Food basket forecasting](https://github.com/LucasDVirtuoso/Metodos-estatisticos-de-previsao-cesta-basica) | Séries temporais: 355 meses de preços, com validação fora da amostra | Time series: 355 months of prices, with out-of-sample validation |
+| [Predição de preços de casas · House price prediction](https://github.com/LucasDVirtuoso/Predicao-de-precos-de-casas-na-california) | Machine learning aplicado a preços de imóveis na Califórnia | Machine learning applied to California house prices |
+| [Análise de comércio exterior · Foreign trade analysis](https://github.com/LucasDVirtuoso/Analise-de-Comercio-Exterior) | Comércio exterior de cidades mineiras, projeto em equipe no NEPE/UFSJ | Foreign trade of cities in Minas Gerais, team project at NEPE/UFSJ |
 
 ---
 
